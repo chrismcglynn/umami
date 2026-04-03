@@ -1,0 +1,57 @@
+/* Light theme overrides */
+html body {
+  --base-color-1: #fafbfc;
+  --base-color-2: #f8f9fb;
+  --base-color-3: #edf0f4;
+  --base-color-4: #e3e8ee;
+  --base-color-5: #d9e0ea;
+  --base-color-6: #d0d8e3;
+  --base-color-7: #b8c4d2;
+  --base-color-8: #a0adbf;
+  --base-color-9: #8898ad;
+  --base-color-10: #7b8da0;
+  --base-color-11: #4d6380;
+  --base-color-12: #1b2d4e;
+
+  --primary-color: #3a9d8e;
+  --primary-font-color: #ffffff;
+
+  --background-color: #ffffff;
+
+  --danger-color: #c03a2b;
+  --danger-font-color: #ffffff;
+
+  --card-shadow: 0 1px 3px rgba(27, 45, 78, 0.04), 0 1px 2px rgba(27, 45, 78, 0.06);
+  --card-shadow-hover: 0 4px 12px rgba(27, 45, 78, 0.08), 0 2px 4px rgba(27, 45, 78, 0.04);
+  --panel-shadow: 0 1px 3px rgba(27, 45, 78, 0.05), 0 1px 2px rgba(27, 45, 78, 0.03);
+  --panel-shadow-hover: 0 8px 24px rgba(27, 45, 78, 0.08), 0 2px 6px rgba(27, 45, 78, 0.04);
+}
+
+/* Dark theme overrides */
+html[data-theme="dark"] body {
+  --base-color-1: #0a1628;
+  --base-color-2: #0e1b30;
+  --base-color-3: #131e33;
+  --base-color-4: #1c2740;
+  --base-color-5: #222d42;
+  --base-color-6: #272f3e;
+  --base-color-7: #3a4558;
+  --base-color-8: #556275;
+  --base-color-9: #6b7a8f;
+  --base-color-10: #7b8da0;
+  --base-color-11: #b0bcc9;
+  --base-color-12: #e3e8ee;
+
+  --primary-color: #3a9d8e;
+  --primary-font-color: #0a1628;
+
+  --background-color: #0a1628;
+
+  --danger-color: #d04437;
+  --danger-font-color: #ffffff;
+
+  --card-shadow: 0 1px 3px rgba(0, 0, 0, 0.12), 0 1px 2px rgba(0, 0, 0, 0.08);
+  --card-shadow-hover: 0 4px 12px rgba(0, 0, 0, 0.16), 0 2px 4px rgba(0, 0, 0, 0.08);
+  --panel-shadow: 0 1px 3px rgba(0, 0, 0, 0.1), 0 1px 2px rgba(0, 0, 0, 0.06);
+  --panel-shadow-hover: 0 8px 24px rgba(0, 0, 0, 0.14), 0 2px 6px rgba(0, 0, 0, 0.06);
+}
